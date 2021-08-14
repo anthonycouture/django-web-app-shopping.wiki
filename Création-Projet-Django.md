@@ -39,6 +39,6 @@ LANGUAGE_CODE = 'fr'
 Exécuter le serveur : `python manage.py runserver`  
 Allez sur l’URL : http://localhost:8000/  
 Vous devez obtenir cette page :
-![First page django](https://github.com/anthonycouture/django-web-app-shopping/blob/master/img-wiki/firstpageDjango.png)
+![First page django](https://github.com/anthonycouture/django-web-app-shopping/blob/master/sources-wiki/firstpageDjango.png)
 
 Pour arrêter le serveur faite control + c
