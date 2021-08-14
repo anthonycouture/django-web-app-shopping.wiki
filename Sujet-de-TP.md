@@ -48,7 +48,7 @@ Créer un super-utilisateur et ajouter les tables à l'intérieur de l'interface
 Pour rappel voici l'url du site d'administration : http://localhost:8000/admin
 
 Résultat attendu :  
-![page_Admin](https://github.com/anthonycouture/django-web-app-shopping/blob/master/img-wiki/page_Admin.png)
+![page_Admin](https://github.com/anthonycouture/django-web-app-shopping/blob/master/sources-wiki/page_Admin.png)
 
 ## Exercice 3 : Authentification
 Créer une page de connexion et d'inscription.  
